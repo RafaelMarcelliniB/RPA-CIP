@@ -1,0 +1,29 @@
+2025-12-15 21:57:35,137 - INFO - Inicializando RPA Bot para búsqueda CIP
+2025-12-15 21:57:35,138 - INFO - ================================================================================
+2025-12-15 21:57:35,138 - INFO - INICIANDO PROCESO COMPLETO DE BÚSQUEDA RPA
+2025-12-15 21:57:35,138 - INFO - ================================================================================
+2025-12-15 21:57:37,243 - INFO - Navegador iniciado correctamente
+2025-12-15 21:57:37,247 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-15 21:57:58,737 - ERROR - Error al navegar a la página: Message: 
+Stacktrace:
+#0 0x5653b2d144ca <unknown>
+#1 0x5653b2762e4b <unknown>
+#2 0x5653b27b5814 <unknown>
+#3 0x5653b27b5a51 <unknown>
+#4 0x5653b2804a44 <unknown>
+#5 0x5653b2801df7 <unknown>
+#6 0x5653b27a7c2a <unknown>
+#7 0x5653b27a8931 <unknown>
+#8 0x5653b2cdacf9 <unknown>
+#9 0x5653b2cddcdc <unknown>
+#10 0x5653b2cc3f79 <unknown>
+#11 0x5653b2cde8b5 <unknown>
+#12 0x5653b2cab9c3 <unknown>
+#13 0x5653b2d01228 <unknown>
+#14 0x5653b2d01403 <unknown>
+#15 0x5653b2d13463 <unknown>
+#16 0x7f66c54c7f54 start_thread
+#17 0x7f66c554b32c __clone3
+
+2025-12-15 21:57:58,993 - INFO - Screenshot guardado: screenshots/error_navegacion_20251215_215758.png
+2025-12-15 21:58:04,094 - INFO - Navegador cerrado correctamente

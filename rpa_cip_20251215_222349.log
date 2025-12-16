@@ -1,0 +1,9 @@
+2025-12-15 22:24:06,128 - INFO - Inicializando RPA Bot para búsqueda CIP
+2025-12-15 22:24:06,130 - INFO - ================================================================================
+2025-12-15 22:24:06,130 - INFO - INICIANDO PROCESO COMPLETO DE BÚSQUEDA RPA
+2025-12-15 22:24:06,130 - INFO - ================================================================================
+2025-12-15 22:24:06,130 - INFO - ====== WebDriver manager ======
+2025-12-15 22:24:06,309 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-15 22:24:12,501 - ERROR - Error al iniciar navegador: Could not reach host. Are you offline?
+2025-12-15 22:24:12,501 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...

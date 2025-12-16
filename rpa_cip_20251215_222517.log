@@ -1,0 +1,45 @@
+2025-12-15 22:25:31,548 - INFO - Inicializando RPA Bot para búsqueda CIP
+2025-12-15 22:25:31,548 - INFO - ================================================================================
+2025-12-15 22:25:31,549 - INFO - INICIANDO PROCESO COMPLETO DE BÚSQUEDA RPA
+2025-12-15 22:25:31,550 - INFO - ================================================================================
+2025-12-15 22:25:31,550 - INFO - ====== WebDriver manager ======
+2025-12-15 22:25:31,724 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-15 22:25:34,399 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-15 22:25:35,239 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-15 22:25:36,734 - INFO - Navegador iniciado correctamente
+2025-12-15 22:25:36,735 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-15 22:25:44,777 - INFO - ✓ Página cargada correctamente
+2025-12-15 22:25:44,852 - INFO - Screenshot guardado: screenshots/01_pagina_inicial_20251215_222544.png
+2025-12-15 22:25:44,853 - INFO - PASO 2: Seleccionando 'Apellidos y Nombres' en Buscar Por
+2025-12-15 22:25:47,906 - INFO - ✓ 'Apellidos y Nombres' seleccionado correctamente
+2025-12-15 22:25:48,005 - INFO - Screenshot guardado: screenshots/02_apellidos_nombres_seleccionado_20251215_222547.png
+2025-12-15 22:25:48,006 - INFO - PASO 3: Seleccionando 'ORDINARIO O VITALICIO' en Tipo Colegiado
+2025-12-15 22:25:50,060 - INFO - ✓ 'ORDINARIO O VITALICIO' seleccionado correctamente
+2025-12-15 22:25:50,149 - INFO - Screenshot guardado: screenshots/03_tipo_ordinario_seleccionado_20251215_222550.png
+2025-12-15 22:25:50,149 - INFO - PASO 4: Ingresando datos personales
+2025-12-15 22:25:52,150 - INFO -   4.1 Ingresando primer apellido: Ramirez
+2025-12-15 22:25:52,846 - INFO -   4.2 Ingresando segundo apellido: Chaupis
+2025-12-15 22:25:53,547 - INFO -   4.3 Ingresando nombre: Aldo
+2025-12-15 22:25:54,254 - INFO - ✓ Datos personales ingresados correctamente
+2025-12-15 22:25:54,337 - INFO - Screenshot guardado: screenshots/04_datos_personales_ingresados_20251215_222554.png
+2025-12-15 22:25:54,338 - INFO - PASO 5: Resolviendo CAPTCHA (Intento 1/3)
+2025-12-15 22:25:55,437 - ERROR - Error al resolver CAPTCHA (intento 1): tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-15 22:25:55,585 - INFO -   CAPTCHA actualizado
+2025-12-15 22:25:58,586 - INFO - PASO 5: Resolviendo CAPTCHA (Intento 2/3)
+2025-12-15 22:25:58,692 - ERROR - Error al resolver CAPTCHA (intento 2): tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-15 22:25:58,811 - INFO -   CAPTCHA actualizado
+2025-12-15 22:26:01,811 - INFO - PASO 5: Resolviendo CAPTCHA (Intento 3/3)
+2025-12-15 22:26:01,948 - ERROR - Error al resolver CAPTCHA (intento 3): tesseract is not installed or it's not in your PATH. See README file for more information.
+2025-12-15 22:26:01,948 - ERROR - No se pudo resolver el CAPTCHA después de todos los intentos
+2025-12-15 22:26:02,027 - INFO - Screenshot guardado: screenshots/error_captcha_20251215_222601.png
+2025-12-15 22:26:02,027 - ERROR - No se pudo resolver el CAPTCHA. Proceso detenido.
+2025-12-15 22:26:02,027 - INFO - 💡 TIP: Resuelve el CAPTCHA manualmente en los próximos 30 segundos...
+2025-12-15 22:26:32,028 - INFO - PASO 6: Ejecutando búsqueda
+2025-12-15 22:26:37,159 - INFO - ✓ Búsqueda ejecutada correctamente
+2025-12-15 22:26:37,255 - INFO - Screenshot guardado: screenshots/06_busqueda_ejecutada_20251215_222637.png
+2025-12-15 22:26:37,255 - INFO - PASO 7: Verificando resultados
+2025-12-15 22:26:40,311 - INFO - No se encontró tabla de resultados
+2025-12-15 22:26:40,312 - WARNING - No se encontraron resultados para la búsqueda
+2025-12-15 22:26:40,312 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...
+2025-12-15 22:27:40,410 - INFO - Navegador cerrado correctamente

@@ -1,0 +1,44 @@
+2025-12-15 22:01:51,705 - INFO - Inicializando RPA Bot para búsqueda CIP
+2025-12-15 22:01:51,709 - INFO - ================================================================================
+2025-12-15 22:01:51,710 - INFO - INICIANDO PROCESO COMPLETO DE BÚSQUEDA RPA
+2025-12-15 22:01:51,710 - INFO - ================================================================================
+2025-12-15 22:01:51,711 - INFO - ====== WebDriver manager ======
+2025-12-15 22:01:51,895 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-15 22:01:52,649 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-15 22:01:53,178 - INFO - There is no [linux64] chromedriver "142.0.7444.175" for browser google-chrome "142.0.7444" in cache
+2025-12-15 22:01:53,178 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-15 22:01:53,839 - INFO - WebDriver version 142.0.7444.175 selected
+2025-12-15 22:01:53,849 - INFO - Modern chrome version https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.175/linux64/chromedriver-linux64.zip
+2025-12-15 22:01:53,850 - INFO - About to download new driver from https://storage.googleapis.com/chrome-for-testing-public/142.0.7444.175/linux64/chromedriver-linux64.zip
+2025-12-15 22:01:54,308 - INFO - Driver downloading response is 200
+2025-12-15 22:01:56,481 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-15 22:01:56,854 - INFO - Driver has been saved in cache [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175]
+2025-12-15 22:01:58,728 - INFO - Navegador iniciado correctamente
+2025-12-15 22:01:58,730 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-15 22:02:00,750 - INFO - Esperando carga de la página...
+2025-12-15 22:02:05,779 - INFO - ✓ Página cargada correctamente - Título encontrado
+2025-12-15 22:02:05,863 - INFO - Screenshot guardado: screenshots/01_pagina_inicial_20251215_220205.png
+2025-12-15 22:02:05,863 - INFO - PASO 2: Seleccionando 'Apellidos y Nombres' en Buscar Por
+2025-12-15 22:02:26,368 - ERROR - Error al seleccionar 'Apellidos y Nombres': Message: 
+Stacktrace:
+#0 0x55bb272c94ca <unknown>
+#1 0x55bb26d17e4b <unknown>
+#2 0x55bb26d6a814 <unknown>
+#3 0x55bb26d6aa51 <unknown>
+#4 0x55bb26db9a44 <unknown>
+#5 0x55bb26db6df7 <unknown>
+#6 0x55bb26d5cc2a <unknown>
+#7 0x55bb26d5d931 <unknown>
+#8 0x55bb2728fcf9 <unknown>
+#9 0x55bb27292cdc <unknown>
+#10 0x55bb27278f79 <unknown>
+#11 0x55bb272938b5 <unknown>
+#12 0x55bb272609c3 <unknown>
+#13 0x55bb272b6228 <unknown>
+#14 0x55bb272b6403 <unknown>
+#15 0x55bb272c8463 <unknown>
+#16 0x7f5098dd7f54 start_thread
+#17 0x7f5098e5b32c __clone3
+
+2025-12-15 22:02:26,571 - INFO - Screenshot guardado: screenshots/error_seleccion_apellidos_20251215_220226.png
+2025-12-15 22:02:32,707 - INFO - Navegador cerrado correctamente

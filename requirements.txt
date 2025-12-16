@@ -1,0 +1,14 @@
+# RPA Bot CIP - Requirements
+# Instalar con: pip install -r requirements.txt
+
+# Selenium - Para automatización web
+selenium>=4.15.0
+
+# Pillow - Para procesamiento de imágenes (compatible con Python 3.13)
+Pillow>=10.2.0
+
+# pytesseract - Para OCR (lectura de CAPTCHA)
+pytesseract>=0.3.10
+
+# webdriver-manager - Para gestión automática de ChromeDriver
+webdriver-manager>=4.0.0
