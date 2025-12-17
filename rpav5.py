@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """
-RPA Bot CIP - VERSIÓN BRUTE FORCE CAPTCHA
+RPA Bot CIP - VERSIÓN BRUTE FORCE CAPTCHA CON AUTO-ACEPTAR
 Prueba todas las respuestas posibles (0-18) hasta acertar
+Hace clic automático en "Aceptar" cuando aparece el modal de error
 """
 
 from selenium import webdriver
@@ -32,7 +33,7 @@ class RPABuscadorCIP:
         self.driver = None
         self.wait = None
         self.headless = headless
-        logging.info("Inicializando RPA Bot CIP con Brute Force CAPTCHA")
+        logging.info("Inicializando RPA Bot CIP con Brute Force CAPTCHA + Auto-Aceptar")
         
         if not os.path.exists("screenshots"):
             os.makedirs("screenshots")
@@ -172,33 +173,59 @@ class RPABuscadorCIP:
             logging.error(f"❌ Error al ingresar datos: {str(e)}")
             return False
     
+    def cerrar_modal_error(self):
+        """
+        🎯 NUEVA FUNCIÓN: Busca y hace clic en el botón "Aceptar" del modal de error
+        Retorna True si encontró y cerró el modal, False si no había modal
+        """
+        try:
+            # Buscar el botón "Aceptar" en el modal
+            # Probamos varios selectores posibles
+            selectores_boton = [
+                "//button[contains(text(), 'Aceptar')]",
+                "//button[contains(text(), 'ACEPTAR')]",
+                "//button[contains(@class, 'btn') and contains(text(), 'Aceptar')]",
+                "//button[@type='button' and contains(text(), 'Aceptar')]",
+                "//div[contains(@class, 'modal')]//button[contains(text(), 'Aceptar')]"
+            ]
+            
+            for selector in selectores_boton:
+                try:
+                    boton_aceptar = WebDriverWait(self.driver, 2).until(
+                        EC.element_to_be_clickable((By.XPATH, selector))
+                    )
+                    
+                    if boton_aceptar.is_displayed():
+                        logging.info("  🔘 Modal de error detectado, haciendo clic en 'Aceptar'...")
+                        boton_aceptar.click()
+                        time.sleep(0.5)
+                        logging.info("  ✅ Modal cerrado exitosamente")
+                        return True
+                        
+                except:
+                    continue
+            
+            # Si llegamos aquí, no se encontró el modal
+            return False
+            
+        except Exception as e:
+            logging.debug(f"No se encontró modal de error: {str(e)}")
+            return False
+    
     def verificar_si_acerto_captcha(self):
         """
         Verifica si el CAPTCHA fue correcto
         Retorna True si acertó, False si falló
         """
         try:
-            time.sleep(2)
+            time.sleep(1.5)
             
-            # Estrategia 1: Buscar mensaje de error del CAPTCHA
-            try:
-                # Buscar mensajes de error comunes
-                errores = self.driver.find_elements(By.XPATH, 
-                    "//*[contains(text(), 'incorrecto') or contains(text(), 'Incorrecto') or "
-                    "contains(text(), 'captcha') or contains(text(), 'CAPTCHA') or "
-                    "contains(text(), 'error') or contains(text(), 'Error')]"
-                )
-                
-                if errores:
-                    for error in errores:
-                        texto_error = error.text.lower()
-                        if 'captcha' in texto_error or 'incorrecto' in texto_error:
-                            logging.info("  ❌ CAPTCHA incorrecto detectado (mensaje de error)")
-                            return False
-            except:
-                pass
+            # Primero verificar si hay modal de error y cerrarlo
+            if self.cerrar_modal_error():
+                # Si había modal de error, significa que el CAPTCHA estaba incorrecto
+                return False
             
-            # Estrategia 2: Verificar si aparecieron resultados o tabla
+            # Estrategia 1: Verificar si aparecieron resultados o tabla
             try:
                 # Si aparece la tabla de resultados, el CAPTCHA fue correcto
                 tabla = self.driver.find_elements(By.CSS_SELECTOR, ".ui-grid-canvas, [ui-grid-row]")
@@ -214,23 +241,18 @@ class RPABuscadorCIP:
             except:
                 pass
             
-            # Estrategia 3: Verificar si el input del CAPTCHA sigue visible (error) o desapareció (éxito)
+            # Estrategia 2: Verificar si el input del CAPTCHA sigue visible
             try:
                 captcha_input = self.driver.find_element(By.CSS_SELECTOR, "input[ng-model='filter.captcha']")
-                # Si el input sigue ahí y está vacío, probablemente falló
-                if captcha_input.is_displayed():
-                    valor = captcha_input.get_attribute('value')
-                    if not valor or valor.strip() == "":
-                        logging.info("  ❌ CAPTCHA incorrecto (input vacío después de intento)")
-                        return False
+                if not captcha_input.is_displayed():
+                    logging.info("  ✅ CAPTCHA CORRECTO - Input desapareció")
+                    return True
             except:
                 # Si el input desapareció, es señal de éxito
-                logging.info("  ✅ CAPTCHA CORRECTO - Input desapareció")
+                logging.info("  ✅ CAPTCHA CORRECTO - Input no encontrado")
                 return True
             
-            # Si no hay señales claras, asumir que aún no se procesó
-            logging.info("  ⏳ Esperando respuesta del servidor...")
-            time.sleep(1)
+            # Si no hay señales claras de éxito, asumimos que falló
             return False
             
         except Exception as e:
@@ -239,11 +261,13 @@ class RPABuscadorCIP:
     
     def resolver_captcha_brute_force(self):
         """
-        🔥 MÉTODO DE FUERZA BRUTA
+        🔥 MÉTODO DE FUERZA BRUTA MEJORADO
         Prueba todas las respuestas de 0 a 18 hasta acertar
+        Cierra automáticamente el modal de error en cada intento fallido
         """
         logging.info("="*60)
         logging.info("🎯 INICIANDO BRUTE FORCE CAPTCHA (0-18)")
+        logging.info("🔘 Auto-Aceptar modal de error activado")
         logging.info("="*60)
         
         for respuesta in range(0, 19):  # 0 a 18
@@ -255,6 +279,7 @@ class RPABuscadorCIP:
                     EC.presence_of_element_located((By.CSS_SELECTOR, "input[ng-model='filter.captcha']"))
                 )
                 captcha_input.clear()
+                time.sleep(0.3)
                 captcha_input.send_keys(str(respuesta))
                 time.sleep(0.3)
                 
@@ -264,9 +289,10 @@ class RPABuscadorCIP:
                 )
                 self.driver.execute_script("arguments[0].click();", btn_consultar)
                 
-                # Verificar si acertó
+                # Esperar respuesta del servidor
                 time.sleep(2)
                 
+                # Verificar si acertó (esta función ya incluye cerrar el modal)
                 if self.verificar_si_acerto_captcha():
                     logging.info("="*60)
                     logging.info(f"🎉 ¡CAPTCHA RESUELTO! Respuesta correcta: {respuesta}")
@@ -275,12 +301,12 @@ class RPABuscadorCIP:
                     return True
                 else:
                     logging.info(f"  ❌ Respuesta {respuesta} incorrecta, continuando...")
-                    
-                    # Si falló, el CAPTCHA no se reinicia, solo continuar
                     time.sleep(0.5)
             
             except Exception as e:
                 logging.error(f"Error al probar respuesta {respuesta}: {str(e)}")
+                # Intentar cerrar modal por si acaso
+                self.cerrar_modal_error()
                 time.sleep(1)
         
         logging.error("="*60)
@@ -320,22 +346,34 @@ class RPABuscadorCIP:
     def ver_detalles(self, index=0):
         """Abre detalles del resultado"""
         try:
-            logging.info(f"\n🔍 Buscando botón 'Ver Detalles'...")
+            logging.info(f"\n🔍 Buscando botón 'Ver Detalle'...")
             time.sleep(2)
             
-            botones = self.driver.find_elements(By.XPATH, 
-                "//button[contains(text(), 'Detalle')] | //button[contains(text(), 'Ver')] | //a[contains(text(), 'Detalle')]"
-            )
+            # Probar diferentes selectores para el botón de detalles
+            selectores = [
+                "//button[contains(text(), 'Detalle')]",
+                "//button[contains(text(), 'Ver')]",
+                "//a[contains(text(), 'Detalle')]",
+                "//button[contains(@ng-click, 'detalle')]",
+                "//i[contains(@class, 'fa-search')]/parent::button"
+            ]
             
-            if botones and index < len(botones):
-                logging.info(f"✓ Botón encontrado, abriendo detalles...")
-                self.driver.execute_script("arguments[0].click();", botones[index])
-                time.sleep(3)
-                self.capturar_screenshot("detalles_abiertos")
-                return True
-            else:
-                logging.warning("⚠️  No se encontraron botones de detalles")
-                return False
+            for selector in selectores:
+                try:
+                    botones = self.driver.find_elements(By.XPATH, selector)
+                    if botones and index < len(botones):
+                        logging.info(f"✓ Botón encontrado, abriendo detalles...")
+                        self.driver.execute_script("arguments[0].scrollIntoView(true);", botones[index])
+                        time.sleep(0.5)
+                        self.driver.execute_script("arguments[0].click();", botones[index])
+                        time.sleep(3)
+                        self.capturar_screenshot("detalles_abiertos")
+                        return True
+                except:
+                    continue
+            
+            logging.warning("⚠️  No se encontraron botones de detalles")
+            return False
                 
         except Exception as e:
             logging.error(f"Error al abrir detalles: {str(e)}")
@@ -364,7 +402,7 @@ class RPABuscadorCIP:
         """Ejecuta el proceso completo de búsqueda con BRUTE FORCE"""
         try:
             logging.info("\n" + "="*80)
-            logging.info("🤖 INICIANDO RPA CON BRUTE FORCE CAPTCHA")
+            logging.info("🤖 INICIANDO RPA CON BRUTE FORCE CAPTCHA + AUTO-ACEPTAR")
             logging.info("="*80 + "\n")
             
             if not self.iniciar_navegador():
@@ -382,7 +420,7 @@ class RPABuscadorCIP:
             if not self.ingresar_datos_personales(primer_apellido, segundo_apellido, nombre):
                 return None
             
-            # 🔥 BRUTE FORCE CAPTCHA
+            # 🔥 BRUTE FORCE CAPTCHA CON AUTO-ACEPTAR
             if not self.resolver_captcha_brute_force():
                 logging.error("❌ No se pudo resolver el CAPTCHA con brute force")
                 return None
@@ -416,8 +454,9 @@ class RPABuscadorCIP:
 def main():
     """Función principal"""
     print("\n" + "="*60)
-    print("🤖 RPA BOT CIP - VERSIÓN BRUTE FORCE")
+    print("🤖 RPA BOT CIP - VERSIÓN BRUTE FORCE + AUTO-ACEPTAR")
     print("   🔥 Resuelve CAPTCHA por fuerza bruta (0-18)")
+    print("   🔘 Cierra automáticamente el modal de error")
     print("="*60 + "\n")
     
     print("Ingrese los datos para la búsqueda:\n")
@@ -432,6 +471,7 @@ def main():
     print(f"\n🔍 Buscando: {primer_apellido} {segundo_apellido} {nombre}")
     print("="*60)
     print("🎯 Estrategia: Probar respuestas 0-18 hasta acertar")
+    print("🔘 Auto-cerrar modal de error en cada intento")
     print("⏱️  Tiempo estimado: 30-60 segundos")
     print("="*60 + "\n")
     
