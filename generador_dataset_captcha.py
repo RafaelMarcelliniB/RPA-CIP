@@ -36,19 +36,59 @@ class GeneradorDatasetCaptcha:
         try:
             print("\n🌐 Iniciando navegador...")
             options = webdriver.ChromeOptions()
+            
+            # Opciones esenciales para Linux
             options.add_argument('--no-sandbox')
             options.add_argument('--disable-dev-shm-usage')
-            options.add_argument('--start-maximized')
+            options.add_argument('--disable-gpu')
+            options.add_argument('--disable-software-rasterizer')
             
+            # Resolver problema de DevToolsActivePort
+            options.add_argument('--remote-debugging-port=9222')
+            options.add_argument('--disable-dev-tools')
+            
+            # Directorio de usuario único
+            options.add_argument(f'--user-data-dir=/tmp/chrome_captcha_{int(time.time())}')
+            
+            # Configuración de ventana
+            options.add_argument('--start-maximized')
+            options.add_argument('--window-size=1920,1080')
+            
+            # Desactivar características innecesarias
+            options.add_argument('--disable-extensions')
+            options.add_argument('--disable-notifications')
+            options.add_argument('--disable-popup-blocking')
+            options.add_argument('--disable-blink-features=AutomationControlled')
+            
+            # Configuración de logging
+            options.add_experimental_option('excludeSwitches', ['enable-logging', 'enable-automation'])
+            options.add_experimental_option('useAutomationExtension', False)
+            
+            # Preferencias adicionales
+            prefs = {
+                'profile.default_content_setting_values.notifications': 2,
+                'profile.default_content_settings.popups': 0
+            }
+            options.add_experimental_option('prefs', prefs)
+            
+            print("   Instalando/verificando ChromeDriver...")
             service = Service(ChromeDriverManager().install())
+            
+            print("   Iniciando Chrome...")
             self.driver = webdriver.Chrome(service=service, options=options)
             self.wait = WebDriverWait(self.driver, 20)
             
-            print("✅ Navegador iniciado")
+            print("✅ Navegador iniciado correctamente")
             return True
             
         except Exception as e:
             print(f"❌ Error al iniciar navegador: {e}")
+            print("\n💡 Soluciones posibles:")
+            print("   1. Asegúrate de que Chrome/Chromium esté instalado:")
+            print("      sudo apt install google-chrome-stable")
+            print("   2. Si usas Chromium: sudo apt install chromium-browser")
+            print("   3. Actualiza ChromeDriver: pip install --upgrade webdriver-manager")
+            print("   4. Cierra todas las instancias de Chrome")
             return False
     
     def navegar_a_pagina(self):
@@ -99,10 +139,10 @@ class GeneradorDatasetCaptcha:
                 if solucion.lower() == 's':
                     return None, False  # Saltar este
                 
-                if solucion.isdigit():
+                if solucion.isdigit() or (solucion.startswith('-') and solucion[1:].isdigit()):
                     break
                 else:
-                    print("   ⚠️  Por favor ingresa solo números")
+                    print("   ⚠️  Por favor ingresa solo números (pueden ser negativos)")
             
             # Guardar con el nombre de la solución
             nombre_archivo = f"captcha_{solucion}.png"
@@ -282,7 +322,7 @@ class GeneradorDatasetCaptcha:
             partes = archivo.replace('captcha_', '').replace('.png', '').split('_')
             resultado = partes[0]
             
-            if resultado.isdigit():
+            if resultado.lstrip('-').isdigit():
                 resultados[resultado] = resultados.get(resultado, 0) + 1
         
         # Mostrar top 10 más frecuentes
@@ -291,7 +331,7 @@ class GeneradorDatasetCaptcha:
         
         for i, (resultado, cantidad) in enumerate(top_resultados, 1):
             barra = "█" * (cantidad // 2)
-            print(f"   {i:2}. Resultado {resultado:2}: {cantidad:3} imágenes {barra}")
+            print(f"   {i:2}. Resultado {resultado:>3}: {cantidad:3} imágenes {barra}")
         
         print(f"\n💾 Dataset guardado en: {os.path.abspath(self.carpeta_dataset)}/")
     
