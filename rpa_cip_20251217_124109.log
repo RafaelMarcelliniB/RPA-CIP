@@ -1,0 +1,68 @@
+2025-12-17 12:41:18,830 - INFO - ======================================================================
+2025-12-17 12:41:18,831 - INFO - 🎯 RPA Bot CIP - VERSIÓN OPTIMIZADA CON ESTADÍSTICAS
+2025-12-17 12:41:18,831 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-17 12:41:18,831 - INFO - ======================================================================
+2025-12-17 12:41:18,832 - INFO - 
+================================================================================
+2025-12-17 12:41:18,832 - INFO - 🤖 INICIANDO RPA CON CAPTCHA SOLVER OPTIMIZADO
+2025-12-17 12:41:18,832 - INFO - 📊 Estrategia basada en análisis estadístico de 500 imágenes
+2025-12-17 12:41:18,832 - INFO - ================================================================================
+
+2025-12-17 12:41:18,832 - INFO - ====== WebDriver manager ======
+2025-12-17 12:41:19,004 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 12:41:19,170 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 12:41:19,803 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-17 12:41:21,647 - INFO - ✓ Navegador iniciado correctamente
+2025-12-17 12:41:21,650 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-17 12:41:30,285 - INFO - ✓ Página cargada correctamente
+2025-12-17 12:41:30,357 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251217_124130.png
+2025-12-17 12:41:30,357 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-17 12:41:33,420 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-17 12:41:33,421 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-17 12:41:35,492 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-17 12:41:35,492 - INFO - Ingresando datos personales...
+2025-12-17 12:41:39,631 - INFO - ✓ Datos ingresados: ramirez chaupis aldo
+2025-12-17 12:41:39,632 - INFO - ======================================================================
+2025-12-17 12:41:39,632 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-17 12:41:39,632 - INFO - 📊 Orden basado en frecuencias estadísticas:
+2025-12-17 12:41:39,632 - INFO -    Top 3: [3]=11.8%, [1]=9.6%, [5]=8.4%
+2025-12-17 12:41:39,633 - INFO - ======================================================================
+2025-12-17 12:41:39,633 - INFO - 
+🔢 Intento 1/19 → Probando: 3 (Prob. acum: 11.8%)
+2025-12-17 12:41:44,172 - INFO -   🔘 Modal de error detectado, cerrando...
+2025-12-17 12:41:44,862 - INFO -   ❌ Incorrecto, continuando...
+2025-12-17 12:41:45,363 - INFO - 
+🔢 Intento 2/19 → Probando: 1 (Prob. acum: 21.4%)
+2025-12-17 12:41:49,843 - INFO -   🔘 Modal de error detectado, cerrando...
+2025-12-17 12:41:50,518 - INFO -   ❌ Incorrecto, continuando...
+2025-12-17 12:41:51,019 - INFO - 
+🔢 Intento 3/19 → Probando: 5 (Prob. acum: 29.8%)
+2025-12-17 12:41:55,491 - INFO -   🔘 Modal de error detectado, cerrando...
+2025-12-17 12:41:56,170 - INFO -   ❌ Incorrecto, continuando...
+2025-12-17 12:41:56,670 - INFO - 
+🔢 Intento 4/19 → Probando: 2 (Prob. acum: 38.2%)
+2025-12-17 12:42:11,847 - INFO -   ✅ CAPTCHA CORRECTO - Tabla de resultados visible
+2025-12-17 12:42:11,848 - INFO - ======================================================================
+2025-12-17 12:42:11,848 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 4 INTENTOS!
+2025-12-17 12:42:11,848 - INFO - ✅ Respuesta correcta: 2
+2025-12-17 12:42:11,849 - INFO - 📊 Eficiencia: 38.2% de probabilidad cubierta
+2025-12-17 12:42:11,849 - INFO - ======================================================================
+2025-12-17 12:42:11,939 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251217_124211.png
+2025-12-17 12:42:11,939 - INFO - 
+📊 Verificando resultados...
+2025-12-17 12:42:14,981 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-17 12:42:15,071 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251217_124214.png
+2025-12-17 12:42:15,072 - INFO - 
+🔍 Buscando número CIP para hacer clic...
+2025-12-17 12:42:17,317 - INFO - ✓ Número CIP encontrado: 100429
+2025-12-17 12:42:17,318 - INFO -   📌 Haciendo clic en el CIP...
+2025-12-17 12:42:20,908 - INFO -   ✅ Detalles abiertos exitosamente
+2025-12-17 12:42:21,014 - INFO - 📸 Screenshot: screenshots/detalles_completos_20251217_124220.png
+2025-12-17 12:42:21,014 - INFO - 
+================================================================================
+2025-12-17 12:42:21,014 - INFO - ✅ PROCESO COMPLETADO EXITOSAMENTE
+2025-12-17 12:42:21,015 - INFO - ================================================================================
+
+2025-12-17 12:42:21,015 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...
+2025-12-17 12:43:21,093 - INFO - 🔒 Navegador cerrado

@@ -1,0 +1,16 @@
+======================================================================
+           DATOS DEL COLEGIADO - CIP
+======================================================================
+
+Número CIP:            100429
+Primer Apellido:       RAMIREZ
+Segundo Apellido:      CHAUPIS
+Nombres:               ALDO ENRIQUE
+Sede:                  HUANUCO
+Condición:             NO HABILITADO
+Fecha Incorporación:   13/05/2008
+Especialidad:          DE SISTEMAS E INFORMATICA
+
+======================================================================
+Fecha de extracción: 18/12/2025 13:27:40
+======================================================================

@@ -1,0 +1,52 @@
+2025-12-18 18:48:02,092 - INFO - ======================================================================
+2025-12-18 18:48:02,093 - INFO - 🚀 RPA Bot CIP - VERSIÓN XAMPP
+2025-12-18 18:48:02,093 - INFO - 💾 Base de datos: cip_db
+2025-12-18 18:48:02,094 - INFO - 🖥️  Servidor: localhost:3306
+2025-12-18 18:48:02,094 - INFO - ======================================================================
+2025-12-18 18:48:02,335 - ERROR - ❌ La tabla 'colegiados' no existe
+2025-12-18 18:48:02,335 - ERROR -    Ejecuta el script SQL en MySQL Workbench primero
+2025-12-18 18:48:27,236 - INFO - 
+================================================================================
+2025-12-18 18:48:27,237 - INFO - 🤖 INICIANDO RPA
+2025-12-18 18:48:27,237 - INFO - ================================================================================
+
+2025-12-18 18:48:27,238 - INFO - ====== WebDriver manager ======
+2025-12-18 18:48:28,706 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 18:48:29,409 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 18:48:30,303 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-18 18:48:41,596 - INFO - ✓ Navegador iniciado correctamente
+2025-12-18 18:48:41,597 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-18 18:48:47,109 - INFO - ✓ Página cargada correctamente
+2025-12-18 18:48:47,309 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251218_184847.png
+2025-12-18 18:48:47,310 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-18 18:48:48,483 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-18 18:48:48,483 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-18 18:48:49,343 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-18 18:48:49,343 - INFO - Ingresando datos personales...
+2025-12-18 18:48:51,076 - INFO - ✓ Datos ingresados: Ramirez Chaupis Aldo
+2025-12-18 18:48:51,077 - INFO - ======================================================================
+2025-12-18 18:48:51,077 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-18 18:48:51,078 - INFO - ======================================================================
+2025-12-18 18:48:51,079 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-18 18:48:59,363 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-18 18:48:59,364 - INFO - ======================================================================
+2025-12-18 18:48:59,364 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 1 INTENTOS!
+2025-12-18 18:48:59,365 - INFO - ✅ Respuesta correcta: 3
+2025-12-18 18:48:59,365 - INFO - 📊 Probabilidad cubierta: 11.8%
+2025-12-18 18:48:59,365 - INFO - ======================================================================
+2025-12-18 18:48:59,456 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251218_184859.png
+2025-12-18 18:48:59,457 - INFO - 
+📊 Verificando resultados...
+2025-12-18 18:49:01,499 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-18 18:49:01,601 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251218_184901.png
+2025-12-18 18:49:01,602 - INFO - 
+🔍 Buscando número CIP...
+2025-12-18 18:49:03,185 - WARNING - ⚠️  No se pudo abrir los detalles
+2025-12-18 18:49:03,185 - INFO - 
+================================================================================
+2025-12-18 18:49:03,185 - INFO - ✅ PROCESO COMPLETADO EN 35.95 SEGUNDOS
+2025-12-18 18:49:03,185 - INFO - ================================================================================
+
+2025-12-18 18:49:03,185 - INFO - 
+⏸️  Navegador permanecerá abierto 30 segundos...

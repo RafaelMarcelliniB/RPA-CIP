@@ -1,0 +1,44 @@
+2025-12-18 10:19:49,528 - INFO - 🚀 RPA Bot CIP - VERSIÓN ULTRA RÁPIDA
+2025-12-18 10:19:49,529 - INFO - 
+======================================================================
+2025-12-18 10:19:49,529 - INFO - 🚀 INICIANDO PROCESO ULTRA RÁPIDO
+2025-12-18 10:19:49,529 - INFO - ======================================================================
+
+2025-12-18 10:19:49,530 - INFO - ====== WebDriver manager ======
+2025-12-18 10:19:49,698 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 10:19:49,853 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 10:19:50,034 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-18 10:19:51,783 - INFO - ✓ Navegador iniciado
+2025-12-18 10:19:51,783 - INFO - Navegando...
+2025-12-18 10:19:57,413 - INFO - ✓ Página cargada
+2025-12-18 10:19:57,981 - INFO - ✓ Apellidos seleccionado
+2025-12-18 10:19:58,333 - INFO - ✓ Ordinario seleccionado
+2025-12-18 10:19:58,333 - INFO - Ingresando datos...
+2025-12-18 10:20:00,146 - INFO - ✓ Datos: raMIREZ cHAUPIS ALDO
+2025-12-18 10:20:00,147 - INFO - ============================================================
+2025-12-18 10:20:00,147 - INFO - 🎯 RESOLVIENDO CAPTCHA...
+2025-12-18 10:20:00,148 - INFO - ============================================================
+2025-12-18 10:20:00,148 - INFO - 🔢 Intento 1/19 → 3
+2025-12-18 10:20:03,663 - INFO - 🔢 Intento 2/19 → 1
+2025-12-18 10:20:07,072 - INFO - 🔢 Intento 3/19 → 5
+2025-12-18 10:20:10,465 - INFO - 🔢 Intento 4/19 → 2
+2025-12-18 10:20:13,884 - INFO - 🔢 Intento 5/19 → 8
+2025-12-18 10:20:17,337 - INFO - 🔢 Intento 6/19 → 7
+2025-12-18 10:20:20,809 - INFO - 🔢 Intento 7/19 → 11
+2025-12-18 10:20:24,226 - INFO - 🔢 Intento 8/19 → 4
+2025-12-18 10:20:27,659 - INFO - 🔢 Intento 9/19 → 0
+2025-12-18 10:20:31,063 - INFO - 🔢 Intento 10/19 → 6
+2025-12-18 10:20:34,469 - INFO - 🔢 Intento 11/19 → 9
+2025-12-18 10:20:37,901 - INFO - 🔢 Intento 12/19 → 10
+2025-12-18 10:20:41,319 - INFO - 🔢 Intento 13/19 → 12
+2025-12-18 10:20:44,742 - INFO - 🔢 Intento 14/19 → 15
+2025-12-18 10:20:48,163 - INFO - 🔢 Intento 15/19 → 13
+2025-12-18 10:20:51,569 - INFO - 🔢 Intento 16/19 → 14
+2025-12-18 10:20:57,692 - INFO - 🔢 Intento 17/19 → 16
+2025-12-18 10:21:01,112 - INFO - 🔢 Intento 18/19 → 17
+2025-12-18 10:21:04,489 - INFO - 🔢 Intento 19/19 → 18
+2025-12-18 10:21:07,887 - ERROR - ❌ NO SE PUDO RESOLVER
+2025-12-18 10:21:07,887 - ERROR - ❌ No se pudo resolver el CAPTCHA
+2025-12-18 10:21:07,887 - INFO - 
+⏸️  Navegador abierto 30s para revisión...
+2025-12-18 10:21:38,263 - INFO - 🔒 Navegador cerrado

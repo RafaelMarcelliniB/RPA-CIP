@@ -1,0 +1,56 @@
+2025-12-19 10:23:26,762 - INFO - ======================================================================
+2025-12-19 10:23:26,763 - INFO - 🚀 RPA Bot CIP - VERSIÓN OPTIMIZADA Y CORREGIDA
+2025-12-19 10:23:26,763 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-19 10:23:26,764 - INFO - ======================================================================
+2025-12-19 10:23:26,764 - INFO - 
+================================================================================
+2025-12-19 10:23:26,765 - INFO - 🤖 INICIANDO RPA CON CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:23:26,766 - INFO - 📊 Estrategia basada en análisis estadístico de 500 imágenes
+2025-12-19 10:23:26,767 - INFO - ================================================================================
+
+2025-12-19 10:23:26,768 - INFO - ====== WebDriver manager ======
+2025-12-19 10:23:26,962 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:23:27,042 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:23:27,106 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-19 10:23:29,603 - INFO - ✓ Navegador iniciado correctamente
+2025-12-19 10:23:29,608 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-19 10:23:35,458 - INFO - ✓ Página cargada correctamente
+2025-12-19 10:23:35,560 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251219_102335.png
+2025-12-19 10:23:35,560 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-19 10:23:36,748 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-19 10:23:36,748 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-19 10:23:37,606 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-19 10:23:37,607 - INFO - Ingresando datos personales...
+2025-12-19 10:23:39,743 - INFO - ✓ Datos ingresados: BArrueta Marcellini Angela
+2025-12-19 10:23:39,744 - INFO - ======================================================================
+2025-12-19 10:23:39,745 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:23:39,745 - INFO - ======================================================================
+2025-12-19 10:23:39,746 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-19 10:23:49,885 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:23:50,203 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:23:50,504 - INFO - 
+🔢 Intento 2/19 → 1 (Prob: 21.4%)
+2025-12-19 10:24:02,412 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-19 10:24:02,412 - INFO - ======================================================================
+2025-12-19 10:24:02,412 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 2 INTENTOS!
+2025-12-19 10:24:02,412 - INFO - ✅ Respuesta correcta: 1
+2025-12-19 10:24:02,412 - INFO - 📊 Probabilidad cubierta: 21.4%
+2025-12-19 10:24:02,412 - INFO - ======================================================================
+2025-12-19 10:24:02,596 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251219_102402.png
+2025-12-19 10:24:02,597 - INFO - 
+📊 Verificando resultados...
+2025-12-19 10:24:04,639 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-19 10:24:04,742 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251219_102404.png
+2025-12-19 10:24:04,742 - INFO - 
+🔍 Buscando número CIP...
+2025-12-19 10:24:06,498 - INFO - ⚠️  Probando botón Ver Detalle...
+2025-12-19 10:24:07,466 - WARNING - ⚠️  No se pudo abrir los detalles
+2025-12-19 10:24:07,468 - INFO - 
+================================================================================
+2025-12-19 10:24:07,469 - INFO - ✅ PROCESO COMPLETADO EN 40.70 SEGUNDOS
+2025-12-19 10:24:07,470 - INFO - ================================================================================
+
+2025-12-19 10:24:07,472 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...
+2025-12-19 10:25:07,931 - INFO - 🔒 Navegador cerrado

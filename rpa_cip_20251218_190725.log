@@ -1,0 +1,99 @@
+2025-12-18 19:07:42,322 - INFO - ======================================================================
+2025-12-18 19:07:42,323 - INFO - 🚀 RPA Bot CIP - VERSIÓN OPTIMIZADA CON MYSQL
+2025-12-18 19:07:42,324 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-18 19:07:42,325 - INFO - 💾 Base de datos: cip_db
+2025-12-18 19:07:42,326 - INFO - ======================================================================
+2025-12-18 19:07:42,326 - INFO - 
+================================================================================
+2025-12-18 19:07:42,327 - INFO - 🤖 INICIANDO RPA
+2025-12-18 19:07:42,327 - INFO - ================================================================================
+
+2025-12-18 19:07:42,327 - INFO - ====== WebDriver manager ======
+2025-12-18 19:07:42,535 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 19:07:42,753 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 19:07:42,970 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-18 19:07:44,480 - INFO - ✓ Navegador iniciado correctamente
+2025-12-18 19:07:44,481 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-18 19:07:49,858 - INFO - ✓ Página cargada correctamente
+2025-12-18 19:07:49,942 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251218_190749.png
+2025-12-18 19:07:49,942 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-18 19:07:51,108 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-18 19:07:51,109 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-18 19:07:51,974 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-18 19:07:51,975 - INFO - Ingresando datos personales...
+2025-12-18 19:07:53,776 - INFO - ✓ Datos ingresados: RAMIREZ CHAUPIS Aldo
+2025-12-18 19:07:53,776 - INFO - ======================================================================
+2025-12-18 19:07:53,776 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-18 19:07:53,776 - INFO - ======================================================================
+2025-12-18 19:07:53,776 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-18 19:07:57,259 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:07:57,597 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:07:57,897 - INFO - 
+🔢 Intento 2/19 → 1 (Prob: 21.4%)
+2025-12-18 19:08:01,282 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:01,617 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:01,918 - INFO - 
+🔢 Intento 3/19 → 5 (Prob: 29.8%)
+2025-12-18 19:08:05,305 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:05,636 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:05,936 - INFO - 
+🔢 Intento 4/19 → 2 (Prob: 38.2%)
+2025-12-18 19:08:09,300 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:09,633 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:09,934 - INFO - 
+🔢 Intento 5/19 → 8 (Prob: 45.2%)
+2025-12-18 19:08:13,284 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:13,619 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:13,920 - INFO - 
+🔢 Intento 6/19 → 7 (Prob: 52.2%)
+2025-12-18 19:08:17,266 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:17,592 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:17,893 - INFO - 
+🔢 Intento 7/19 → 11 (Prob: 58.8%)
+2025-12-18 19:08:21,283 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:21,618 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:21,919 - INFO - 
+🔢 Intento 8/19 → 4 (Prob: 65.4%)
+2025-12-18 19:08:25,287 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:25,623 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:25,924 - INFO - 
+🔢 Intento 9/19 → 0 (Prob: 71.2%)
+2025-12-18 19:08:29,303 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:29,640 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:29,941 - INFO - 
+🔢 Intento 10/19 → 6 (Prob: 76.4%)
+2025-12-18 19:08:33,323 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:33,659 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:33,959 - INFO - 
+🔢 Intento 11/19 → 9 (Prob: 81.4%)
+2025-12-18 19:08:37,332 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:37,665 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:37,966 - INFO - 
+🔢 Intento 12/19 → 10 (Prob: 85.6%)
+2025-12-18 19:08:41,344 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:08:41,675 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:08:41,976 - INFO - 
+🔢 Intento 13/19 → 12 (Prob: 89.8%)
+2025-12-18 19:08:50,177 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-18 19:08:50,177 - INFO - ======================================================================
+2025-12-18 19:08:50,177 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 13 INTENTOS!
+2025-12-18 19:08:50,177 - INFO - ✅ Respuesta correcta: 12
+2025-12-18 19:08:50,178 - INFO - 📊 Probabilidad cubierta: 89.8%
+2025-12-18 19:08:50,178 - INFO - ======================================================================
+2025-12-18 19:08:50,269 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251218_190850.png
+2025-12-18 19:08:50,269 - INFO - 
+📊 Verificando resultados...
+2025-12-18 19:08:52,318 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-18 19:08:52,417 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251218_190852.png
+2025-12-18 19:08:52,417 - INFO - 
+🔍 Buscando número CIP...
+2025-12-18 19:08:54,008 - WARNING - ⚠️  No se pudo abrir los detalles
+2025-12-18 19:08:54,009 - INFO - 
+================================================================================
+2025-12-18 19:08:54,009 - INFO - ✅ PROCESO COMPLETADO EN 71.68 SEGUNDOS
+2025-12-18 19:08:54,009 - INFO - ================================================================================
+
+2025-12-18 19:08:54,009 - INFO - 
+⏸️  Navegador permanecerá abierto 30 segundos...
+2025-12-18 19:09:24,342 - INFO - 🔒 Navegador cerrado

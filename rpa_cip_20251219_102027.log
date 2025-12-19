@@ -1,0 +1,72 @@
+2025-12-19 10:20:49,183 - INFO - ======================================================================
+2025-12-19 10:20:49,183 - INFO - 🚀 RPA Bot CIP - VERSIÓN OPTIMIZADA Y CORREGIDA
+2025-12-19 10:20:49,183 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-19 10:20:49,183 - INFO - ======================================================================
+2025-12-19 10:20:49,184 - INFO - 
+================================================================================
+2025-12-19 10:20:49,184 - INFO - 🤖 INICIANDO RPA CON CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:20:49,184 - INFO - 📊 Estrategia basada en análisis estadístico de 500 imágenes
+2025-12-19 10:20:49,184 - INFO - ================================================================================
+
+2025-12-19 10:20:49,186 - INFO - ====== WebDriver manager ======
+2025-12-19 10:20:49,383 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:20:49,450 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:20:49,529 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-19 10:20:52,376 - INFO - ✓ Navegador iniciado correctamente
+2025-12-19 10:20:52,382 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-19 10:20:58,977 - INFO - ✓ Página cargada correctamente
+2025-12-19 10:20:59,113 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251219_102058.png
+2025-12-19 10:20:59,113 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-19 10:21:00,300 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-19 10:21:00,301 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-19 10:21:01,185 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-19 10:21:01,186 - INFO - Ingresando datos personales...
+2025-12-19 10:21:03,357 - INFO - ✓ Datos ingresados: Barrueta MArcellini ANgela
+2025-12-19 10:21:03,357 - INFO - ======================================================================
+2025-12-19 10:21:03,357 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:21:03,358 - INFO - ======================================================================
+2025-12-19 10:21:03,359 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-19 10:21:06,962 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:21:07,311 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:21:07,612 - INFO - 
+🔢 Intento 2/19 → 1 (Prob: 21.4%)
+2025-12-19 10:21:11,075 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:21:11,482 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:21:11,786 - INFO - 
+🔢 Intento 3/19 → 5 (Prob: 29.8%)
+2025-12-19 10:21:15,802 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:21:16,152 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:21:16,452 - INFO - 
+🔢 Intento 4/19 → 2 (Prob: 38.2%)
+2025-12-19 10:21:19,982 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:21:20,343 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:21:20,644 - INFO - 
+🔢 Intento 5/19 → 8 (Prob: 45.2%)
+2025-12-19 10:21:24,192 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:21:24,580 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:21:24,880 - INFO - 
+🔢 Intento 6/19 → 7 (Prob: 52.2%)
+2025-12-19 10:21:36,801 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-19 10:21:36,801 - INFO - ======================================================================
+2025-12-19 10:21:36,801 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 6 INTENTOS!
+2025-12-19 10:21:36,802 - INFO - ✅ Respuesta correcta: 7
+2025-12-19 10:21:36,802 - INFO - 📊 Probabilidad cubierta: 52.2%
+2025-12-19 10:21:36,803 - INFO - ======================================================================
+2025-12-19 10:21:37,004 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251219_102136.png
+2025-12-19 10:21:37,005 - INFO - 
+📊 Verificando resultados...
+2025-12-19 10:21:39,066 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-19 10:21:39,209 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251219_102139.png
+2025-12-19 10:21:39,211 - INFO - 
+🔍 Buscando número CIP...
+2025-12-19 10:21:40,871 - INFO - ⚠️  Probando botón Ver Detalle...
+2025-12-19 10:21:40,959 - WARNING - ⚠️  No se pudo abrir los detalles
+2025-12-19 10:21:40,959 - INFO - 
+================================================================================
+2025-12-19 10:21:40,960 - INFO - ✅ PROCESO COMPLETADO EN 51.78 SEGUNDOS
+2025-12-19 10:21:40,961 - INFO - ================================================================================
+
+2025-12-19 10:21:40,962 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...
+2025-12-19 10:22:41,321 - INFO - 🔒 Navegador cerrado

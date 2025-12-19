@@ -1,0 +1,59 @@
+2025-12-17 12:50:39,671 - INFO - 🚀 RPA Bot CIP - VERSIÓN ULTRA RÁPIDA
+2025-12-17 12:50:39,672 - INFO - 
+======================================================================
+2025-12-17 12:50:39,673 - INFO - 🚀 INICIANDO PROCESO ULTRA RÁPIDO
+2025-12-17 12:50:39,674 - INFO - ======================================================================
+
+2025-12-17 12:50:39,675 - INFO - ====== WebDriver manager ======
+2025-12-17 12:50:39,845 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 12:50:40,407 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-17 12:50:40,932 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-17 12:50:42,806 - INFO - ✓ Navegador iniciado
+2025-12-17 12:50:42,806 - INFO - Navegando...
+2025-12-17 12:50:47,869 - INFO - ✓ Página cargada
+2025-12-17 12:50:48,428 - INFO - ✓ Apellidos seleccionado
+2025-12-17 12:50:48,777 - INFO - ✓ Ordinario seleccionado
+2025-12-17 12:50:48,777 - INFO - Ingresando datos...
+2025-12-17 12:50:50,501 - INFO - ✓ Datos: ramirez chaupis aldo
+2025-12-17 12:50:50,502 - INFO - ============================================================
+2025-12-17 12:50:50,502 - INFO - 🎯 RESOLVIENDO CAPTCHA...
+2025-12-17 12:50:50,502 - INFO - ============================================================
+2025-12-17 12:50:50,503 - INFO - 🔢 Intento 1/19 → 3
+2025-12-17 12:50:53,942 - INFO - 🔢 Intento 2/19 → 1
+2025-12-17 12:50:57,283 - INFO - 🔢 Intento 3/19 → 5
+2025-12-17 12:51:00,641 - INFO - 🔢 Intento 4/19 → 2
+2025-12-17 12:51:04,009 - INFO - 🔢 Intento 5/19 → 8
+2025-12-17 12:51:07,387 - INFO - 🔢 Intento 6/19 → 7
+2025-12-17 12:51:10,764 - INFO - 🔢 Intento 7/19 → 11
+2025-12-17 12:51:14,148 - INFO - 🔢 Intento 8/19 → 4
+2025-12-17 12:51:17,480 - INFO - 🔢 Intento 9/19 → 0
+2025-12-17 12:51:20,853 - INFO - 🔢 Intento 10/19 → 6
+2025-12-17 12:51:24,209 - INFO - 🔢 Intento 11/19 → 9
+2025-12-17 12:51:27,598 - INFO - 🔢 Intento 12/19 → 10
+2025-12-17 12:51:30,954 - INFO - 🔢 Intento 13/19 → 12
+2025-12-17 12:51:34,288 - INFO - 🔢 Intento 14/19 → 15
+2025-12-17 12:51:37,655 - INFO - 🔢 Intento 15/19 → 13
+2025-12-17 12:51:41,055 - INFO - 🔢 Intento 16/19 → 14
+2025-12-17 12:51:44,437 - INFO - 🔢 Intento 17/19 → 16
+2025-12-17 12:51:47,869 - INFO - 🔢 Intento 18/19 → 17
+2025-12-17 12:51:51,238 - INFO - 🔢 Intento 19/19 → 18
+2025-12-17 12:51:57,101 - INFO -   ✅ CAPTCHA CORRECTO
+2025-12-17 12:51:57,101 - INFO - ============================================================
+2025-12-17 12:51:57,102 - INFO - 🎉 ¡RESUELTO EN 19 INTENTOS! → Respuesta: 18
+2025-12-17 12:51:57,102 - INFO - ============================================================
+2025-12-17 12:51:57,102 - INFO - 📊 Verificando resultados...
+2025-12-17 12:51:58,607 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=48877): Failed to establish a new connection: [Errno 111] Connection refused")': /session/679589b6fbce9c9fdf415625627befe4/elements
+2025-12-17 12:51:58,609 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=48877): Failed to establish a new connection: [Errno 111] Connection refused")': /session/679589b6fbce9c9fdf415625627befe4/elements
+2025-12-17 12:51:58,611 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=48877): Failed to establish a new connection: [Errno 111] Connection refused")': /session/679589b6fbce9c9fdf415625627befe4/elements
+2025-12-17 12:51:58,612 - ERROR - Error: HTTPConnectionPool(host='localhost', port=48877): Max retries exceeded with url: /session/679589b6fbce9c9fdf415625627befe4/elements (Caused by NewConnectionError("HTTPConnection(host='localhost', port=48877): Failed to establish a new connection: [Errno 111] Connection refused"))
+2025-12-17 12:51:58,613 - INFO - 
+======================================================================
+2025-12-17 12:51:58,613 - INFO - ✅ PROCESO COMPLETADO EN 78.94 SEGUNDOS
+2025-12-17 12:51:58,613 - INFO - ======================================================================
+
+2025-12-17 12:51:58,613 - INFO - 
+⏸️  Navegador abierto 30s para revisión...
+2025-12-17 12:52:28,615 - WARNING - Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=48877): Failed to establish a new connection: [Errno 111] Connection refused")': /session/679589b6fbce9c9fdf415625627befe4
+2025-12-17 12:52:28,618 - WARNING - Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=48877): Failed to establish a new connection: [Errno 111] Connection refused")': /session/679589b6fbce9c9fdf415625627befe4
+2025-12-17 12:52:28,620 - WARNING - Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError("HTTPConnection(host='localhost', port=48877): Failed to establish a new connection: [Errno 111] Connection refused")': /session/679589b6fbce9c9fdf415625627befe4
+2025-12-17 12:52:28,623 - INFO - 🔒 Navegador cerrado

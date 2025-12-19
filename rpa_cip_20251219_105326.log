@@ -1,0 +1,66 @@
+2025-12-19 10:53:45,244 - INFO - ======================================================================
+2025-12-19 10:53:45,246 - INFO - 🚀 RPA Bot CIP - VERSIÓN OPTIMIZADA MYSQL
+2025-12-19 10:53:45,246 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-19 10:53:45,247 - INFO - ======================================================================
+2025-12-19 10:53:45,247 - INFO - 
+================================================================================
+2025-12-19 10:53:45,247 - INFO - 🤖 INICIANDO RPA CON CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:53:45,247 - INFO - 📊 Estrategia basada en análisis estadístico de 500 imágenes
+2025-12-19 10:53:45,247 - INFO - ================================================================================
+
+2025-12-19 10:53:45,248 - INFO - ====== WebDriver manager ======
+2025-12-19 10:53:45,460 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:53:45,555 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:53:45,641 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-19 10:53:48,514 - INFO - ✓ Navegador iniciado correctamente
+2025-12-19 10:53:48,515 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-19 10:53:55,098 - INFO - ✓ Página cargada correctamente
+2025-12-19 10:53:55,098 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-19 10:53:56,320 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-19 10:53:56,321 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-19 10:53:57,219 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-19 10:53:57,225 - INFO - Ingresando datos personales...
+2025-12-19 10:53:58,767 - INFO - ✓ Datos ingresados: Marcellini  Ruben
+2025-12-19 10:53:58,768 - INFO - ======================================================================
+2025-12-19 10:53:58,768 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:53:58,769 - INFO - ======================================================================
+2025-12-19 10:53:58,770 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-19 10:54:10,830 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-19 10:54:10,830 - INFO - ======================================================================
+2025-12-19 10:54:10,830 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 1 INTENTOS!
+2025-12-19 10:54:10,830 - INFO - ✅ Respuesta correcta: 3
+2025-12-19 10:54:10,831 - INFO - 📊 Probabilidad cubierta: 11.8%
+2025-12-19 10:54:10,831 - INFO - ======================================================================
+2025-12-19 10:54:10,831 - INFO - 
+📊 Verificando resultados...
+2025-12-19 10:54:12,902 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-19 10:54:12,902 - INFO - 
+🔍 Buscando ícono de detalles (resultado #1)...
+2025-12-19 10:54:14,926 - INFO - ✓ Ícono de detalles encontrado (#1)
+2025-12-19 10:54:14,926 - INFO -   📌 Haciendo clic en el ícono de búsqueda...
+2025-12-19 10:54:15,709 - INFO -   ✅ Click normal exitoso
+2025-12-19 10:54:18,745 - INFO -   ✅ Modal de detalles abierto exitosamente
+2025-12-19 10:54:18,746 - INFO - 
+📋 Extrayendo datos del modal...
+2025-12-19 10:54:21,901 - INFO - ======================================================================
+2025-12-19 10:54:21,901 - INFO - ✅ DATOS EXTRAÍDOS EXITOSAMENTE:
+2025-12-19 10:54:21,901 - INFO - ======================================================================
+2025-12-19 10:54:21,902 - INFO -   📌 CIP:                 98465
+2025-12-19 10:54:21,902 - INFO -   📌 Primer Apellido:     MARCELLINI
+2025-12-19 10:54:21,902 - INFO -   📌 Segundo Apellido:    JACHA
+2025-12-19 10:54:21,902 - INFO -   📌 Nombres:             RUBEN
+2025-12-19 10:54:21,902 - INFO -   📌 Sede:                HUANUCO
+2025-12-19 10:54:21,902 - INFO -   📌 Condición:           HABILITADO
+2025-12-19 10:54:21,902 - INFO -   📌 Fecha Incorporación: 12/02/2008
+2025-12-19 10:54:21,902 - INFO -   📌 Especialidad:        CIVIL
+2025-12-19 10:54:21,902 - INFO - ======================================================================
+2025-12-19 10:54:21,907 - INFO - ✅ Conexión a base de datos establecida
+2025-12-19 10:54:28,092 - INFO - 💾 Datos guardados en base de datos exitosamente
+2025-12-19 10:54:28,093 - INFO - 
+================================================================================
+2025-12-19 10:54:28,093 - INFO - ✅ PROCESO COMPLETADO EN 42.85 SEGUNDOS
+2025-12-19 10:54:28,093 - INFO - ================================================================================
+
+2025-12-19 10:54:28,094 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...

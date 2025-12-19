@@ -1,0 +1,64 @@
+2025-12-19 10:30:32,790 - INFO - ======================================================================
+2025-12-19 10:30:32,792 - INFO - 🚀 RPA Bot CIP - VERSIÓN OPTIMIZADA Y CORREGIDA
+2025-12-19 10:30:32,792 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-19 10:30:32,793 - INFO - ======================================================================
+2025-12-19 10:30:32,793 - INFO - 
+================================================================================
+2025-12-19 10:30:32,794 - INFO - 🤖 INICIANDO RPA CON CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:30:32,794 - INFO - 📊 Estrategia basada en análisis estadístico de 500 imágenes
+2025-12-19 10:30:32,794 - INFO - ================================================================================
+
+2025-12-19 10:30:32,794 - INFO - ====== WebDriver manager ======
+2025-12-19 10:30:32,976 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:30:33,041 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:30:33,103 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-19 10:30:35,761 - INFO - ✓ Navegador iniciado correctamente
+2025-12-19 10:30:35,767 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-19 10:30:42,843 - INFO - ✓ Página cargada correctamente
+2025-12-19 10:30:42,999 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251219_103042.png
+2025-12-19 10:30:42,999 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-19 10:30:44,213 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-19 10:30:44,213 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-19 10:30:45,139 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-19 10:30:45,139 - INFO - Ingresando datos personales...
+2025-12-19 10:30:47,247 - INFO - ✓ Datos ingresados: BARRUETA MARCELLINI ANGELA
+2025-12-19 10:30:47,247 - INFO - ======================================================================
+2025-12-19 10:30:47,247 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:30:47,247 - INFO - ======================================================================
+2025-12-19 10:30:47,248 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-19 10:30:50,847 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:30:51,218 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:30:51,519 - INFO - 
+🔢 Intento 2/19 → 1 (Prob: 21.4%)
+2025-12-19 10:30:55,115 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:30:55,474 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:30:55,775 - INFO - 
+🔢 Intento 3/19 → 5 (Prob: 29.8%)
+2025-12-19 10:30:59,331 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:30:59,702 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:31:00,004 - INFO - 
+🔢 Intento 4/19 → 2 (Prob: 38.2%)
+2025-12-19 10:31:12,104 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-19 10:31:12,110 - INFO - ======================================================================
+2025-12-19 10:31:12,111 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 4 INTENTOS!
+2025-12-19 10:31:12,112 - INFO - ✅ Respuesta correcta: 2
+2025-12-19 10:31:12,113 - INFO - 📊 Probabilidad cubierta: 38.2%
+2025-12-19 10:31:12,116 - INFO - ======================================================================
+2025-12-19 10:31:12,290 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251219_103112.png
+2025-12-19 10:31:12,291 - INFO - 
+📊 Verificando resultados...
+2025-12-19 10:31:14,346 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-19 10:31:14,658 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251219_103114.png
+2025-12-19 10:31:14,659 - INFO - 
+🔍 Buscando número CIP...
+2025-12-19 10:31:16,367 - INFO - ⚠️  Probando botón Ver Detalle...
+2025-12-19 10:31:16,535 - WARNING - ⚠️  No se pudo abrir los detalles
+2025-12-19 10:31:16,537 - INFO - 
+================================================================================
+2025-12-19 10:31:16,538 - INFO - ✅ PROCESO COMPLETADO EN 43.74 SEGUNDOS
+2025-12-19 10:31:16,538 - INFO - ================================================================================
+
+2025-12-19 10:31:16,538 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...
+2025-12-19 10:32:16,926 - INFO - 🔒 Navegador cerrado

@@ -1,0 +1,89 @@
+2025-12-18 19:16:08,189 - INFO - ======================================================================
+2025-12-18 19:16:08,191 - INFO - 🚀 RPA Bot CIP - VERSIÓN OPTIMIZADA Y CORREGIDA
+2025-12-18 19:16:08,192 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-18 19:16:08,193 - INFO - ======================================================================
+2025-12-18 19:16:08,193 - INFO - 
+================================================================================
+2025-12-18 19:16:08,194 - INFO - 🤖 INICIANDO RPA CON CAPTCHA SOLVER OPTIMIZADO
+2025-12-18 19:16:08,194 - INFO - 📊 Estrategia basada en análisis estadístico de 500 imágenes
+2025-12-18 19:16:08,195 - INFO - ================================================================================
+
+2025-12-18 19:16:08,195 - INFO - ====== WebDriver manager ======
+2025-12-18 19:16:08,369 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 19:16:08,774 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-18 19:16:09,079 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-18 19:16:10,923 - INFO - ✓ Navegador iniciado correctamente
+2025-12-18 19:16:10,931 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-18 19:16:16,025 - INFO - ✓ Página cargada correctamente
+2025-12-18 19:16:16,105 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251218_191616.png
+2025-12-18 19:16:16,106 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-18 19:16:17,276 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-18 19:16:17,276 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-18 19:16:18,143 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-18 19:16:18,144 - INFO - Ingresando datos personales...
+2025-12-18 19:16:19,927 - INFO - ✓ Datos ingresados: Ramirez CHAUPIS ALDO
+2025-12-18 19:16:19,927 - INFO - ======================================================================
+2025-12-18 19:16:19,928 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-18 19:16:19,929 - INFO - ======================================================================
+2025-12-18 19:16:19,929 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-18 19:16:23,409 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:16:23,742 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:16:24,042 - INFO - 
+🔢 Intento 2/19 → 1 (Prob: 21.4%)
+2025-12-18 19:16:27,351 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:16:27,676 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:16:27,977 - INFO - 
+🔢 Intento 3/19 → 5 (Prob: 29.8%)
+2025-12-18 19:16:31,341 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:16:31,673 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:16:31,974 - INFO - 
+🔢 Intento 4/19 → 2 (Prob: 38.2%)
+2025-12-18 19:16:35,343 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:16:35,683 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:16:35,983 - INFO - 
+🔢 Intento 5/19 → 8 (Prob: 45.2%)
+2025-12-18 19:16:39,354 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-18 19:16:39,683 - INFO -   ❌ Incorrecto, continuando...
+2025-12-18 19:16:39,984 - INFO - 
+🔢 Intento 6/19 → 7 (Prob: 52.2%)
+2025-12-18 19:16:51,504 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-18 19:16:51,505 - INFO - ======================================================================
+2025-12-18 19:16:51,505 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 6 INTENTOS!
+2025-12-18 19:16:51,506 - INFO - ✅ Respuesta correcta: 7
+2025-12-18 19:16:51,506 - INFO - 📊 Probabilidad cubierta: 52.2%
+2025-12-18 19:16:51,506 - INFO - ======================================================================
+2025-12-18 19:16:51,597 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251218_191651.png
+2025-12-18 19:16:51,597 - INFO - 
+📊 Verificando resultados...
+2025-12-18 19:16:53,646 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-18 19:16:53,737 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251218_191653.png
+2025-12-18 19:16:53,737 - INFO - 
+🔍 Buscando número CIP...
+2025-12-18 19:16:55,390 - INFO - ✓ Número CIP encontrado: 100429
+2025-12-18 19:16:55,390 - INFO -   📌 Haciendo clic...
+2025-12-18 19:16:58,759 - INFO -   ✅ Detalles abiertos exitosamente
+2025-12-18 19:16:58,877 - INFO - 📸 Screenshot: screenshots/detalles_completos_20251218_191658.png
+2025-12-18 19:16:58,877 - INFO - 
+📋 Extrayendo datos del modal...
+2025-12-18 19:17:01,776 - INFO - ======================================================================
+2025-12-18 19:17:01,777 - INFO - ✅ DATOS EXTRAÍDOS EXITOSAMENTE:
+2025-12-18 19:17:01,777 - INFO - ======================================================================
+2025-12-18 19:17:01,777 - INFO -   📌 CIP:                 100429
+2025-12-18 19:17:01,777 - INFO -   📌 Primer Apellido:     RAMIREZ
+2025-12-18 19:17:01,778 - INFO -   📌 Segundo Apellido:    CHAUPIS
+2025-12-18 19:17:01,778 - INFO -   📌 Nombres:             ALDO ENRIQUE
+2025-12-18 19:17:01,778 - INFO -   📌 Sede:                HUANUCO
+2025-12-18 19:17:01,778 - INFO -   📌 Condición:           NO HABILITADO
+2025-12-18 19:17:01,778 - INFO -   📌 Fecha Incorporación: 13/05/2008
+2025-12-18 19:17:01,779 - INFO -   📌 Especialidad:        DE SISTEMAS E INFORMATICA
+2025-12-18 19:17:01,779 - INFO - ======================================================================
+2025-12-18 19:17:01,780 - INFO - 💾 Datos guardados en: datos_colegiado_20251218_191701.txt
+2025-12-18 19:17:01,780 - INFO - 
+================================================================================
+2025-12-18 19:17:01,780 - INFO - ✅ PROCESO COMPLETADO EN 53.59 SEGUNDOS
+2025-12-18 19:17:01,781 - INFO - ================================================================================
+
+2025-12-18 19:17:01,781 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...
+2025-12-18 19:18:03,116 - INFO - 🔒 Navegador cerrado

@@ -1,0 +1,130 @@
+2025-12-19 10:46:43,615 - INFO - ======================================================================
+2025-12-19 10:46:43,618 - INFO - 🚀 RPA Bot CIP - VERSIÓN OPTIMIZADA Y CORREGIDA V2
+2025-12-19 10:46:43,618 - INFO - 📊 Basado en análisis de 500 imágenes CAPTCHA
+2025-12-19 10:46:43,619 - INFO - ======================================================================
+2025-12-19 10:46:43,619 - INFO - 
+================================================================================
+2025-12-19 10:46:43,619 - INFO - 🤖 INICIANDO RPA CON CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:46:43,619 - INFO - 📊 Estrategia basada en análisis estadístico de 500 imágenes
+2025-12-19 10:46:43,620 - INFO - ================================================================================
+
+2025-12-19 10:46:43,620 - INFO - ====== WebDriver manager ======
+2025-12-19 10:46:43,884 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:46:44,021 - INFO - Get LATEST chromedriver version for google-chrome
+2025-12-19 10:46:44,110 - INFO - Driver [/home/rafaelm/.wdm/drivers/chromedriver/linux64/142.0.7444.175/chromedriver-linux64/chromedriver] found in cache
+2025-12-19 10:46:48,451 - INFO - ✓ Navegador iniciado correctamente
+2025-12-19 10:46:48,452 - INFO - Navegando a: https://cipvirtual.cip.org.pe/sicecolegiacionweb/externo/consultaCol/#
+2025-12-19 10:46:55,706 - INFO - ✓ Página cargada correctamente
+2025-12-19 10:46:55,953 - INFO - 📸 Screenshot: screenshots/01_pagina_inicial_20251219_104655.png
+2025-12-19 10:46:55,956 - INFO - Seleccionando 'Apellidos y Nombres'...
+2025-12-19 10:46:57,309 - INFO - ✓ 'Apellidos y Nombres' seleccionado
+2025-12-19 10:46:57,309 - INFO - Seleccionando 'ORDINARIO'...
+2025-12-19 10:46:58,236 - INFO - ✓ 'ORDINARIO' seleccionado
+2025-12-19 10:46:58,247 - INFO - Ingresando datos personales...
+2025-12-19 10:47:01,631 - INFO - ✓ Datos ingresados: Barrueta MArcellini angela
+2025-12-19 10:47:01,632 - INFO - ======================================================================
+2025-12-19 10:47:01,632 - INFO - 🎯 INICIANDO CAPTCHA SOLVER OPTIMIZADO
+2025-12-19 10:47:01,632 - INFO - ======================================================================
+2025-12-19 10:47:01,633 - INFO - 
+🔢 Intento 1/19 → 3 (Prob: 11.8%)
+2025-12-19 10:47:05,445 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:05,844 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:06,145 - INFO - 
+🔢 Intento 2/19 → 1 (Prob: 21.4%)
+2025-12-19 10:47:10,131 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:10,577 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:10,879 - INFO - 
+🔢 Intento 3/19 → 5 (Prob: 29.8%)
+2025-12-19 10:47:14,673 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:15,047 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:15,349 - INFO - 
+🔢 Intento 4/19 → 2 (Prob: 38.2%)
+2025-12-19 10:47:19,308 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:20,204 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:20,513 - INFO - 
+🔢 Intento 5/19 → 8 (Prob: 45.2%)
+2025-12-19 10:47:24,194 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:24,570 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:24,871 - INFO - 
+🔢 Intento 6/19 → 7 (Prob: 52.2%)
+2025-12-19 10:47:28,615 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:28,975 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:29,277 - INFO - 
+🔢 Intento 7/19 → 11 (Prob: 58.8%)
+2025-12-19 10:47:32,763 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:33,181 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:33,482 - INFO - 
+🔢 Intento 8/19 → 4 (Prob: 65.4%)
+2025-12-19 10:47:36,911 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:37,300 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:37,600 - INFO - 
+🔢 Intento 9/19 → 0 (Prob: 71.2%)
+2025-12-19 10:47:41,365 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:41,759 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:42,061 - INFO - 
+🔢 Intento 10/19 → 6 (Prob: 76.4%)
+2025-12-19 10:47:45,489 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:45,844 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:46,145 - INFO - 
+🔢 Intento 11/19 → 9 (Prob: 81.4%)
+2025-12-19 10:47:49,595 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:49,934 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:50,235 - INFO - 
+🔢 Intento 12/19 → 10 (Prob: 85.6%)
+2025-12-19 10:47:53,716 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:54,085 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:54,386 - INFO - 
+🔢 Intento 13/19 → 12 (Prob: 89.8%)
+2025-12-19 10:47:57,801 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:47:58,178 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:47:58,479 - INFO - 
+🔢 Intento 14/19 → 15 (Prob: 93.0%)
+2025-12-19 10:48:01,990 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:48:02,408 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:48:02,709 - INFO - 
+🔢 Intento 15/19 → 13 (Prob: 95.6%)
+2025-12-19 10:48:06,162 - INFO -   🔘 Modal detectado, cerrando...
+2025-12-19 10:48:06,513 - INFO -   ❌ Incorrecto, continuando...
+2025-12-19 10:48:06,814 - INFO - 
+🔢 Intento 16/19 → 14 (Prob: 97.2%)
+2025-12-19 10:48:18,613 - INFO -   ✅ CAPTCHA CORRECTO - Tabla visible
+2025-12-19 10:48:18,613 - INFO - ======================================================================
+2025-12-19 10:48:18,613 - INFO - 🎉 ¡CAPTCHA RESUELTO EN 16 INTENTOS!
+2025-12-19 10:48:18,614 - INFO - ✅ Respuesta correcta: 14
+2025-12-19 10:48:18,614 - INFO - 📊 Probabilidad cubierta: 97.2%
+2025-12-19 10:48:18,614 - INFO - ======================================================================
+2025-12-19 10:48:18,789 - INFO - 📸 Screenshot: screenshots/captcha_resuelto_20251219_104818.png
+2025-12-19 10:48:18,790 - INFO - 
+📊 Verificando resultados...
+2025-12-19 10:48:20,842 - INFO - ✅ Se encontraron 2 resultado(s)
+2025-12-19 10:48:21,056 - INFO - 📸 Screenshot: screenshots/resultados_encontrados_20251219_104820.png
+2025-12-19 10:48:21,057 - INFO - 
+🔍 Buscando ícono de detalles (resultado #1)...
+2025-12-19 10:48:23,172 - INFO - ✓ Ícono de detalles encontrado (#1)
+2025-12-19 10:48:23,175 - INFO -   📌 Haciendo clic en el ícono de búsqueda...
+2025-12-19 10:48:24,029 - INFO -   ✅ Click normal exitoso
+2025-12-19 10:48:27,057 - INFO -   ✅ Modal de detalles abierto exitosamente
+2025-12-19 10:48:27,323 - INFO - 📸 Screenshot: screenshots/modal_detalles_abierto_20251219_104827.png
+2025-12-19 10:48:27,324 - INFO - 
+📋 Extrayendo datos del modal...
+2025-12-19 10:48:30,577 - INFO - ======================================================================
+2025-12-19 10:48:30,578 - INFO - ✅ DATOS EXTRAÍDOS EXITOSAMENTE:
+2025-12-19 10:48:30,579 - INFO - ======================================================================
+2025-12-19 10:48:30,579 - INFO -   📌 CIP:                 217756
+2025-12-19 10:48:30,580 - INFO -   📌 Primer Apellido:     BARRUETA
+2025-12-19 10:48:30,581 - INFO -   📌 Segundo Apellido:    MARCELLINI
+2025-12-19 10:48:30,582 - INFO -   📌 Nombres:             ANGELA GABRIELA
+2025-12-19 10:48:30,583 - INFO -   📌 Sede:                HUANUCO
+2025-12-19 10:48:30,585 - INFO -   📌 Condición:           NO HABILITADO
+2025-12-19 10:48:30,586 - INFO -   📌 Fecha Incorporación: 17/09/2018
+2025-12-19 10:48:30,588 - INFO -   📌 Especialidad:        CIVIL
+2025-12-19 10:48:30,589 - INFO - ======================================================================
+2025-12-19 10:48:32,181 - INFO - ✅ Conexión a base de datos establecida
+2025-12-19 10:48:34,052 - INFO - 💾 Datos guardados en base de datos exitosamente
+2025-12-19 10:48:34,053 - INFO - 
+================================================================================
+2025-12-19 10:48:34,054 - INFO - ✅ PROCESO COMPLETADO EN 110.43 SEGUNDOS
+2025-12-19 10:48:34,054 - INFO - ================================================================================
+
+2025-12-19 10:48:34,055 - INFO - 
+⏸️  Navegador permanecerá abierto 60 segundos para revisión...
