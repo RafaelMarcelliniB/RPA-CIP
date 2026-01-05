@@ -5,7 +5,7 @@
 **rpa_search.py** es un script unificado que integra las funcionalidades de `rpa11.py` y `rpacip.py`. Permite ejecutar búsquedas en el portal CIP por:
 - **Nombre** (Apellido1, Apellido2, Nombre) — a partir de un CSV con columnas `Apellido1, Apellido2, Nombre`.
 - **Número CIP** — a partir de un CSV con columna `CIP`.
-
+- **DESCARGAR LA RAMA cleanup/keep-core DE PREFERENCIA SINO DESCARGARAN BASURA TAMBIEN :V `CIP`.
 El script procesa los registros en paralelo usando múltiples instancias de Chrome (WebDriver). Guarda los datos extraídos en una base de datos MySQL.
 
 ---
